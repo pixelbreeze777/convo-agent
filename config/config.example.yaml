@@ -1,0 +1,22 @@
+# Скопируйте в config.yaml и заполните значения.
+
+telegram:
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  # Список username (с @ или без), которым разрешено пользоваться ботом. Пустой или отсутствующий = доступ у всех.
+  allowed_usernames:
+    - user123
+    - user1234
+
+linkedin:
+  # Каталог для сохранения сессии браузера (cookies, localStorage).
+  # При первом запуске откроется браузер — войдите в LinkedIn вручную.
+  user_data_dir: "data/linkedin_browser"
+
+# Лимиты для безопасности (см. docs/SAFETY_AND_LIMITS.md)
+safety:
+  max_connections_per_run: 5   # максимум приглашений принять за один /connections
+  max_connections_per_day: 20  # максимум в день (остальное — в следующий день)
+
+storage:
+  # Путь к SQLite-базе
+  database_path: "data/linked_bot.db"
